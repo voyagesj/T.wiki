@@ -1,6 +1,4 @@
----
-SharePoint Document Library Delete All items
----
+
 SharePoint Document library item 모두 삭제
 ```C#
 public class HendleSPListItem
